@@ -282,9 +282,9 @@
     ]},
     '1130': { title: '11/30 聖馬可區', stops: [
       { n: '沈船書店', q: 'Libreria Acqua Alta Venezia', lat: 45.4378, lng: 12.3422, lp: 'r' },
+      { n: 'Rasse 領票處', q: 'Calle de le Rasse 4536 Venezia', lat: 45.4344, lng: 12.3424, lp: 'r' },
       { n: '總督宮', q: 'Palazzo Ducale Venezia', lat: 45.4337, lng: 12.3404, lp: 'b' },
       { n: '聖馬可廣場', q: 'Piazza San Marco Venezia', lat: 45.4341, lng: 12.3380, lp: 'l' },
-      { n: 'Rasse 集合點', q: 'Calle de le Rasse 4536 Venezia', lat: 45.4344, lng: 12.3424, lp: 'r' },
       { n: '聖馬可大教堂', q: 'Basilica di San Marco Venezia', lat: 45.4345, lng: 12.3397, lp: 't' },
       { n: 'San Zaccaria 碼頭', q: 'San Zaccaria vaporetto Venezia', lat: 45.4334, lng: 12.3430, lp: 'b' }
     ]}
